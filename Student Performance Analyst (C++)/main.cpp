@@ -15,7 +15,7 @@ int main(){
     cout<<"***************************************************"<<endl;
     cout<<endl;
 
-    int number_of_student;+
+    int number_of_student;
 
     cout<<"Total number of students: ";             //• Ask the user to enter: Number of students
     cin>>number_of_student;
